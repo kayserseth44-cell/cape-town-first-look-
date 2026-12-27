@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141413">
+<title>Leave It Like That: first look</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="film" data-at="gate">
+  <div id="stage" aria-hidden="true"><canvas id="world"></canvas><div id="still"></div><div id="photos"></div><canvas id="roads"></canvas><div id="shade"></div><div id="print"></div><div id="black"></div></div>
+  <div id="touch" hidden></div>
+  <div id="pins"></div>
+  <div id="ring"></div>
+  <div id="words" role="status" aria-live="polite"></div>
+  <p id="tag"></p>
+  <p id="credit"></p>
+  <header id="top"><button id="sound" type="button" aria-pressed="false">Sound off</button><button id="skip" type="button" hidden>Skip to the map</button></header>
+  <nav id="foot"></nav>
+  <section id="gate">
+    <h1>Do we just leave it like that?</h1>
+    <p>Cape Town, past and present. A first look at the documentary, about four minutes.</p>
+    <div class="go"><button id="begin" type="button" class="main">Begin with sound</button><button id="quiet" type="button">Begin in silence</button><button id="explore" type="button">Explore now</button></div>
+    <p class="note" id="load">Best with headphones. Turn your phone off silent.</p>
+  </section>
+  <dialog id="about"></dialog>
+</main>
+<script type="module" src="film.js"></script>
+</body>
+</html>
